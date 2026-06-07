@@ -68,7 +68,7 @@ Google Fonts used:
 ### 1. Download or clone the project
 
 ```bash
-git clone https://github.com/your-username/hanumankind-big-dawgs-site.git
+git clone https://github.com/my-username/hanumankind-big-dawgs-site.git
 cd hanumankind-big-dawgs-site
 ```
 
